@@ -1,0 +1,174 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
+  
+    
+    background-color: #F7ECFF;  
+    color: #333;
+
+
+
+  background-image: url("images/starss1.png");
+  background-repeat: repeat;
+  background-position: top left;
+
+  background-size: 360px auto;   
+}
+
+
+/* Header */
+header {
+    
+    
+    background-color: #721D94;   
+    color: #ffffff;
+    background-image:  
+    url("images/starss1.png"),
+    url("images/starss1.png");
+
+    background-repeat: no-repeat;
+    background-size:  
+    650px 700px, 
+    650px 700px;
+    
+    background-position: 
+    left,
+    right;
+
+    
+    padding: 8px 2px;
+    text-align: center;
+}
+
+
+.header-title {
+    display: flex;
+    align-items: center; 
+    justify-content: center; 
+    gap: 5px; 
+   
+}
+
+.header-title h1 {
+     font-family: "Play", sans-serif;
+}
+
+
+.team-logo {
+    width: 250px;
+    height: auto;
+}
+
+/* Navigation */
+nav {
+
+    position: sticky;
+    top: 0;            
+    z-index: 999;  
+
+
+    background-color: #720007;  
+    color: #ffffff;
+
+    padding: 10px;
+    text-align: center;
+    font-family: "Play", sans-serif;
+
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    
+}
+
+nav a {
+    color: rgb(255, 255, 255);
+    margin: 0 15px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a:hover,
+nav a:focus {
+
+    text-decoration: underline;
+}
+
+/* Sections */
+section {
+    scroll-margin-top: 80px;
+
+    max-width: 1000px;
+    margin: 20px auto;
+    padding: 40px 20px;
+    background: #57156B;
+
+    color: #ffffff;
+
+    border-radius: 8px;
+}
+
+/* Cards */
+.card {
+
+    background-color: #FFFFFF;  
+    color: #333333;
+
+    padding: 20px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+/* Headings */
+h2 {
+    color: #ffffff;
+}
+
+/* Footer */
+footer {
+    text-align: center;
+    padding: 20px;
+    
+    background-color: #57156B; 
+    color: #ffffff;
+
+    margin-top: 30px;
+}
+
+/* Card container for side-by-side layout */
+.card-container {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* Make cards share space */
+.card-container .card {
+    flex: 1;
+    min-width: 250px;
+}
+
+
+.robot-gallery {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-top: 20px;
+}
+
+.robot-gallery img {
+  width: 45%;
+  max-width: 400px;
+  border-radius: 12px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.robot-gallery img:hover {
+  transform: scale(1.05);
+}
+
+
+
+    
+    
+
